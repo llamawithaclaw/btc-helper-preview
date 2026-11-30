@@ -1,11 +1,11 @@
 {
-  "read_id": "2026-11-29",
-  "publication_id": "2026-11-29T10:00:10.215Z",
+  "read_id": "2026-11-30",
+  "publication_id": "2026-11-30T10:00:10.938Z",
   "schema_version": "public_read_v1",
   "methodology_version": "phase1_reserve_tracker_v1",
-  "source_audit_at": "2026-11-29T10:00:10.215Z",
-  "btc_reference_at": "2026-11-29T10:00:10.215Z",
-  "btc_reference_price_usd": 58583,
+  "source_audit_at": "2026-11-30T10:00:10.938Z",
+  "btc_reference_at": "2026-11-30T10:00:10.938Z",
+  "btc_reference_price_usd": 59228,
   "baseline_instruction": "continue",
   "reserve_instruction": "hold",
   "market_context": "cautious",
@@ -20,22 +20,22 @@
   "benchmark_withheld_reason": "degraded_run",
   "benchmark_public_status": "withheld",
   "benchmark_internal_status": "in_line",
-  "evidence_bundle_id": "btc-helper-evidence-2026-11-29-aefc1df0e1c9",
-  "evidence_bundle_hash": "sha256:aefc1df0e1c96fe7f7a74959232c0d22984cae2de79fa551c3777404bed60115",
+  "evidence_bundle_id": "btc-helper-evidence-2026-11-30-e62aa538bb8a",
+  "evidence_bundle_hash": "sha256:e62aa538bb8aa8d0f706170cd11821e9fff74c15e075b8e678171f41bcb15514",
   "evidence_bundle_schema_version": "btc_helper_evidence_bundle_v1",
   "evidence_capture_kind": "grounded_reconstruction",
   "evidence_capture_label": "Grounded reconstruction",
-  "evidence_source_retrieval_at": "2026-11-29T10:00:10.215Z",
-  "evidence_source_data_as_of": "2026-11-29T10:00:02.973Z",
+  "evidence_source_retrieval_at": "2026-11-30T10:00:10.938Z",
+  "evidence_source_data_as_of": "2026-11-30T10:00:02.830Z",
   "evidence_freshness_state": "degraded",
   "evidence_correction_status": "no_known_correction",
-  "build_id": "btc-helper-20261129-20261129100010",
-  "content_hash": "sha256:282f1cf9c9f465d1c0805c95308f45f67f2f0aff73b36f497b39d6448b38a0b8",
+  "build_id": "btc-helper-20261130-20261130100010",
+  "content_hash": "sha256:53a9c5058b4e516fcb863eb36160c893e2a71a7391facecff6855d1cd7202a84",
   "benchmark": {
-    "btc_helper_cumulative_btc": 0.0029087351983596555,
-    "baseline_cumulative_btc": 0.0029087351983596555,
-    "btc_helper_portfolio_value": 170.4024341255037,
-    "baseline_portfolio_value": 170.4024341255037,
+    "btc_helper_cumulative_btc": 0.002925619104620208,
+    "baseline_cumulative_btc": 0.002925619104620208,
+    "btc_helper_portfolio_value": 173.27856832844566,
+    "baseline_portfolio_value": 173.27856832844566,
     "benchmark_difference_pct": 0,
     "benchmark_calculated": true,
     "benchmark_eligibility": "withheld",
@@ -52,7 +52,7 @@
     },
     "ledger_daily_history": {
       "path": "ledger/public-daily-history.json",
-      "sha256": "sha256:31b109d80627c66837432a20dbad889c1e57d95553e1315665585535ab490196"
+      "sha256": "sha256:8d7e8389701fb9167a22b3b0a973677c9dc87a8c445b7d527a7e8a6787b4c339"
     },
     "ledger_publication_status": {
       "path": "ledger/public-publication-status.json",
@@ -60,31 +60,31 @@
     },
     "ledger_benchmark_summary": {
       "path": "ledger/public-benchmark-summary.json",
-      "sha256": "sha256:45345f4d94cd24f2f99945ba28e85699f69cb7f7211545b88873294a92d647f7"
+      "sha256": "sha256:7a85569c46c237db6cdee70f760daffca5be955a8d45bc6e2eb6c7e2b0f1251f"
     },
     "homepage": {
       "path": "index.html",
-      "sha256": "sha256:914f8f2fdb40d9b57f6e1ea52027d3c27d20fd231acd24c8740a3f3d5a29b3b3"
+      "sha256": "sha256:3a202d71d909e7595eecfeaac1c6908d94b05a4cd15d3c6524027f794ec176b7"
     },
     "daily_read": {
-      "path": "history/2026-11-29/index.html",
-      "sha256": "sha256:a0edee7a8b451ab5c7395cf91ee0228be98ee33b6ba5dcb5679b519654cbfb7c"
+      "path": "history/2026-11-30/index.html",
+      "sha256": "sha256:c5b36cc958c47a75a55d91440482278fb679ba0ad218bd20c056080ab94a56aa"
     },
     "archive": {
       "path": "archive.html",
-      "sha256": "sha256:b2224fbf55353317c280c0aaa1a0a0a768652b0ce736c4a7abb70fe170a03187"
+      "sha256": "sha256:8a1c158e62c96853786091ab7c171bd5b37c1f4d4a29158680da9b406b429cd2"
     },
     "track": {
       "path": "track.html",
-      "sha256": "sha256:a0c89ddca296775b026602c770c0c9c28d1120f62a871bad54d4e84f28224c30"
+      "sha256": "sha256:e3f999a30242efa59e1fa07341b2d79650e5ac14d23560a6a1f3a8bde7e19c9d"
     },
     "evidence": {
       "path": "evidence.html",
-      "sha256": "sha256:9733c462c865f403f2ad7fa7ea7ad24736a6cde4a9e13638c325dcb71de62eb4"
+      "sha256": "sha256:61110fc6c495b1bd51dabb4e8dd51f1e5f9640c34dd04ce8a06ad332d2316e92"
     },
     "source_health": {
       "path": "data-sources.html",
-      "sha256": "sha256:544a7a0f608c788ca57fa9981120e07d00343b59f5c182f87d2f4348278edcff"
+      "sha256": "sha256:8d29447c31b09a97218fe2595a49218017d61b730fc966e527f989a16f568719"
     },
     "trust": {
       "path": "trust.html",
@@ -92,27 +92,27 @@
     },
     "latest_post": {
       "path": "latest-post.txt",
-      "sha256": "sha256:43315f46418c9821b48548caad7f9610abbe481254f529beb0bf2e32271bc9a4"
+      "sha256": "sha256:91140e7536b0e39a3b29198a4f824299c3512a046de9252131cf2a5357abd825"
     },
     "x_post": {
       "path": "x-post.txt",
-      "sha256": "sha256:2afc3fdba6b2cf641d4e324e370fe3fa1a7f371692b6acccc792c2b8d14cf2b2"
+      "sha256": "sha256:ec0583ac6a18265dd3d7789e1695956b5f70608d3cf3ce53a3dd29428f34a999"
     },
     "rss": {
       "path": "feed.xml",
-      "sha256": "sha256:48b13c40798dc8d075a24eb3c1951b2adf6064c445a076594b92ad4238a4ce82"
+      "sha256": "sha256:dd919d3f18a3c1678cdb1d97a7b2457a2ac28693f94c52aa34b6d26f0604823d"
     },
     "csv": {
       "path": "latest-read.csv",
-      "sha256": "sha256:722da5e387755fcf4453d9112f35bfdcdb1575d02621bcd3e54ee03c55f27e4a"
+      "sha256": "sha256:e400581c169b9a0f8e594b2ae38ca66818cf12ee7af3855d03cce2fbf47c77f9"
     },
     "summary": {
       "path": "summary.json",
-      "sha256": "sha256:45345f4d94cd24f2f99945ba28e85699f69cb7f7211545b88873294a92d647f7"
+      "sha256": "sha256:7a85569c46c237db6cdee70f760daffca5be955a8d45bc6e2eb6c7e2b0f1251f"
     },
     "source_snapshot": {
-      "path": "source-snapshots/2026-11-29.json",
-      "sha256": "sha256:6872516197ee8adb57a7a7721d57433fecae682d530eca76f90aba5b6f0416cc"
+      "path": "source-snapshots/2026-11-30.json",
+      "sha256": "sha256:a9aefcf4b04401c4beaad6ddbf95c2b82aa924d93688be55d266ad45b141aca3"
     },
     "security_txt": {
       "path": ".well-known/security.txt",
@@ -120,16 +120,16 @@
     },
     "social_card_html": {
       "path": "card/card.html",
-      "sha256": "sha256:7669fa93837c4d370d0cc8f143e8605ce9e7299a7750641604054df0b019ecc7"
+      "sha256": "sha256:c39b4d6689ac8b13fdc423c34ee7a26533e9a2372550120c70ac6696461c34ca"
     },
     "social_card_image": {
       "path": "card/latest-read-card.png",
-      "sha256": "sha256:4cb99c32e309b270bcbd5d1b31f386bf03b4446a01b219b433d214c18ff7ac46"
+      "sha256": "sha256:7a35b738bb450cb3d49a07eceed1c029d5cf105a77955f7cb03351598caf42e7"
     },
     "dated_social_card_image": {
-      "path": "history/2026-11-29/social-card.png",
-      "sha256": "sha256:4cb99c32e309b270bcbd5d1b31f386bf03b4446a01b219b433d214c18ff7ac46"
+      "path": "history/2026-11-30/social-card.png",
+      "sha256": "sha256:7a35b738bb450cb3d49a07eceed1c029d5cf105a77955f7cb03351598caf42e7"
     }
   },
-  "generated_at": "2026-11-29T10:00:23.201Z"
+  "generated_at": "2026-11-30T10:00:24.069Z"
 }

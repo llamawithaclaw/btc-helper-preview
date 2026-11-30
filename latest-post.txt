@@ -1,11 +1,11 @@
-BTC Helper, 2026-11-29
+BTC Helper, 2026-11-30
 - Baseline instruction: Continue
 - Reserve instruction: Hold
 - Market context: Cautious
 - Source health: Reduced
 - Coverage: Limited
 - Run quality: Degraded
-- BTC: $58,583
+- BTC: $59,228
 - Benchmark interpretation: withheld for degraded run
 - Plan summary: Written baseline unchanged; optional reserve held
 - Why: Valuation is favorable, but holder stress or macro/flow friction argues for baseline-only selective accumulation.
