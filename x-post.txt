@@ -1,7 +1,7 @@
-BTC Helper today: Written baseline unchanged; optional reserve held.
+BTC Helper today: Written baseline unchanged; optional reserve marked for review.
 
-Why: Favorable valuation, but holder/macro/flow friction argues baseline only.
+Why: Valuation is favorable, holder behavior is confirming enough, and lev...
 Source health: Reduced; coverage Limited
-BTC ref: $52,861
+BTC ref: $50,449
 
-Full read: https://btchelper.app/history/2026-12-03/
+Full read: https://btchelper.app/history/2026-12-04/
