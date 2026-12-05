@@ -1,25 +1,25 @@
 {
-  "date": "2026-11-28",
-  "title": "Slowing Liquidity Keeps Bitcoin Recovery Unconfirmed",
-  "summary": "The weekly macro thesis remains cautious: liquidity growth appears to be stalling, even while funding conditions remain orderly. Bitcoin scarcity does not establish a near-term price floor, and targeted market support is not the same as broad monetary easing.",
-  "regime": "Cautious; liquidity momentum fading",
+  "date": "2026-12-05",
+  "title": "Funding Risk Comes Before the Easing Thesis",
+  "summary": "This week’s macro thesis is cautious: pressure on dollar funding could matter before any eventual easing helps Bitcoin. Long-term monetary conviction and valuation models do not establish a near-term price floor; the funding-risk case still needs confirmation in observable conditions.",
+  "regime": "Cautious; funding relief unconfirmed",
   "thesisBullets": [
-    "A high level of available liquidity can coexist with a weakening impulse for asset prices; direction matters as well as size.",
-    "The current macro discussion points to softer collateral support, not an established system-wide funding crisis.",
-    "Targeted equity support in China does not by itself confirm a broad monetary stimulus turn.",
-    "Renewed Bitcoin price weakness challenges early bottom calls without resolving the longer-term monetary thesis."
+    "The key risk is a mismatch in timing: financing pressure can force decisions before expected liquidity relief arrives.",
+    "A strong dollar can reflect healthy credit growth or a shortage of settlement cash; the distinction matters more than direction alone.",
+    "High headline liquidity does not necessarily mean improving access to funding or stronger demand for Bitcoin.",
+    "Competing valuation approaches leave substantial uncertainty around downside boundaries; a model cannot establish a price floor."
   ],
   "btcImplications": [
-    "Treat a durable recovery as a hypothesis requiring demand and funding confirmation, not as a consequence of fixed supply.",
-    "Watch whether policy support reaches broader credit and funding conditions before assuming it benefits Bitcoin demand.",
-    "Keep the ability to withstand forced selling separate from long-term conviction.",
+    "Treat easier funding as a scenario to verify, not a reason to assume a Bitcoin recovery is already established.",
+    "Watch financing access and the capacity to withstand drawdowns alongside long-term conviction.",
+    "Look for spot-demand and selling-pressure confirmation before interpreting a price rebound as durable.",
     "This weekly macro outlook provides context; BTC Helper’s mechanical daily signal remains separate and unchanged."
   ],
   "factorImplications": [
     {
       "factor": "Valuation",
-      "weeklyChange": "Bottom thesis challenged",
-      "dailyImplication": "Valuation confirmation needed"
+      "weeklyChange": "Model uncertainty in focus",
+      "dailyImplication": "Independent confirmation needed"
     },
     {
       "factor": "Holder behavior",
@@ -28,37 +28,36 @@
     },
     {
       "factor": "Flows",
-      "weeklyChange": "Broad demand improvement unconfirmed",
-      "dailyImplication": "Spot-demand confirmation needed"
+      "weeklyChange": "Demand improvement unconfirmed",
+      "dailyImplication": "Spot-demand watch"
     },
     {
       "factor": "Macro",
-      "weeklyChange": "Liquidity momentum softer",
-      "dailyImplication": "Funding and collateral watch"
+      "weeklyChange": "Funding-risk thesis in focus",
+      "dailyImplication": "Funding-relief confirmation needed"
     },
     {
       "factor": "Leverage",
-      "weeklyChange": "Forced-selling risk in focus",
-      "dailyImplication": "Deleveraging watch"
+      "weeklyChange": "Refinancing vulnerability in focus",
+      "dailyImplication": "Forced-selling watch"
     }
   ],
   "counterThesis": [
-    "Orderly funding could cushion slowing liquidity growth and allow risk appetite to stabilize.",
-    "Broader easing could follow targeted support, improving the backdrop before cautious expectations adjust.",
-    "Bitcoin demand could recover without an immediate acceleration in global liquidity."
+    "Funding pressure may remain contained, allowing risk appetite to stabilize before broad easing appears.",
+    "Liquidity relief could arrive sooner than the cautious thesis expects.",
+    "Bitcoin demand could strengthen even without a broad improvement in dollar funding."
   ],
   "watchNext": [
-    "Whether liquidity growth resumes or continues to flatten.",
-    "Whether collateral softness spreads into funding stress.",
-    "Whether targeted support in China develops into broader monetary easing.",
-    "Whether Bitcoin rebounds are accompanied by sustained spot demand and reduced selling pressure.",
-    "Whether bond-market signals of weaker growth are confirmed by broader credit conditions."
+    "Whether dollar strength accompanies expanding credit or tighter access to cash.",
+    "Whether headline liquidity is accompanied by improving funding conditions.",
+    "Whether refinancing access remains available to leveraged Bitcoin holders.",
+    "Whether Bitcoin rebounds attract sustained spot demand and reduced selling pressure."
   ],
   "whatWouldChange": [
-    "Renewed liquidity growth alongside sustained Bitcoin demand would weaken the cautious recovery assessment.",
-    "Broader funding strain and persistent selling would strengthen the near-term downside-risk case.",
-    "A rebound without demand confirmation or broader easing would leave the recovery case unresolved."
+    "Improving funding access alongside sustained Bitcoin demand would weaken the cautious thesis.",
+    "Wider financing strain and forced selling would strengthen the downside-risk case.",
+    "A price rebound without funding or demand confirmation would leave the recovery thesis unresolved."
   ],
-  "xPost": "BTC Helper Weekly Macro Thesis: Cautious; liquidity momentum fading\n\nThesis: A high level of available liquidity can coexist with...\nRisk: Orderly funding could cushion slowing liq...\nWatch: Whether liquidity growth resumes or conti...\n\nhttps://btchelper.app/weekly-macro-thesis/2026-11-28/",
+  "xPost": "BTC Helper Weekly Macro Thesis: Cautious; funding relief unconfirmed\n\nThesis: The key risk is a mismatch in timing: financing press...\nRisk: Funding pressure may remain contained, al...\nWatch: Whether dollar strength accompanies expan...\n\nhttps://btchelper.app/weekly-macro-thesis/2026-12-05/",
   "createdAt": null
 }
