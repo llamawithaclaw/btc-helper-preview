@@ -1,10 +1,10 @@
 {
   "methodology_version": "phase1_reserve_tracker_v1",
   "start_date": "2026-04-20",
-  "updated_at": "2026-12-06T10:00:09.197Z",
-  "days_tracked": 215,
-  "btc_helper_portfolio_value": 135.65091026954013,
-  "baseline_portfolio_value": 135.65091026954013,
+  "updated_at": "2026-12-07T10:01:09.403Z",
+  "days_tracked": 216,
+  "btc_helper_portfolio_value": 147.34842289727823,
+  "baseline_portfolio_value": 147.34842289727823,
   "benchmark_difference_pct": 0,
   "benchmark_calculated": true,
   "benchmark_eligibility": "withheld",
@@ -12,7 +12,7 @@
   "benchmark_public_status": "withheld",
   "benchmark_internal_status": "in_line",
   "benchmark_status": "withheld",
-  "btc_helper_cumulative_btc": 0.0030425235004943397,
-  "baseline_cumulative_btc": 0.0030425235004943397,
+  "btc_helper_cumulative_btc": 0.003063313089068382,
+  "baseline_cumulative_btc": 0.003063313089068382,
   "current_reserve_balance": 0
 }
