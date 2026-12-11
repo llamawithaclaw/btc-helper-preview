@@ -124,6 +124,13 @@
       "reason_code": "publication_failure",
       "public_reason": "No public read was published. A safeguard stopped publication because earlier missing reads had no recorded status. The read was not published later.",
       "recorded_at": "2026-11-10T11:27:26.694Z"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "no_public_read_published",
+      "reason_code": "publication_failure",
+      "public_reason": "No public read was published. A safeguard stopped publication because the previous day's read had not been fully recorded after an error. The read was not published later.",
+      "recorded_at": "2026-12-10T14:08:13.000Z"
     }
   ]
 }
