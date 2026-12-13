@@ -1,11 +1,11 @@
-BTC Helper, 2026-12-12
+BTC Helper, 2026-12-13
 - Baseline instruction: Continue
 - Reserve instruction: Review
 - Market context: Aggressive
 - Source health: Reduced
 - Coverage: Limited
 - Run quality: Degraded
-- BTC: $47,608
+- BTC: $48,211
 - Benchmark interpretation: withheld for degraded run
 - Plan summary: Written baseline unchanged; optional reserve is marked for review
 - Why: Valuation is favorable, holder behavior is confirming enough, and leverage does not appear dangerously extended.
